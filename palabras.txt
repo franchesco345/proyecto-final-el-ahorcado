@@ -1,0 +1,7 @@
+plata,material blanco
+oro,material brillante 
+pablo, nombre del profesor del curso
+jesus,milagro de dios
+sergio,alumno del curso
+diccionario,lista para buscar palabras y claves
+guido,nombre del creador de python
